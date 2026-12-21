@@ -1,0 +1,7 @@
+key.jks
+android.jar
+obj/
+gen/
+*.apk
+*.idsig
+*.dex

@@ -1,0 +1,1 @@
+package app.oweather;import android.appwidget.*;import android.content.*;public class Small extends AppWidgetProvider{public void onUpdate(Context c,AppWidgetManager m,int[]i){W.widgets(c);W.schedule(c);}}
