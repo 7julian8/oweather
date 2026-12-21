@@ -77,6 +77,10 @@ bash build.sh
 
 The script creates `OWeather.apk`. If there is no `key.jks`, it creates a new signing key.
 
+## Store listing metadata
+
+The `fastlane/metadata/android/en-US/` directory contains the app's English (US) store listing text and release notes. Fastlane is a tool and metadata format used to manage app-store releases; F-Droid can use this metadata for its app listing. These files describe the app but do not by themselves submit it to F-Droid or configure an F-Droid build.
+
 ## Usage
 
 1. Open the app and finish setup.
