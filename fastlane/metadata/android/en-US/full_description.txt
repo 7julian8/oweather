@@ -1,7 +1,1 @@
-O Weather is a minimal weather app with a calm, dark design. No account, ads, or API key.
-
-See current conditions, the next 48 hours, and a 16-day forecast. Check air quality and pollen where data is available, save cities, and add a small or wide home-screen widget. Optional alerts can notify you about sudden weather changes.
-
-The app uses your location for local forecasts. Weather and city-search requests go to Open-Meteo. Your location is also used by your device's geocoding service to find a city name.
-
-Weather data by Open-Meteo (CC BY 4.0); air quality and pollen data from CAMS.
+O Weather is a minimalist, true-black Android weather app. It shows current conditions, a 48-hour and 16-day forecast, and air quality and pollen where available. It has city search, saved cities, two home screen widgets and alerts for sudden weather changes. No account, no ads, no analytics, no third-party libraries.
