@@ -1,10 +1,15 @@
-# O Weather
+<p align="center">
+  <img src="fastlane/metadata/android/icon.png" alt="O Weather icon" width="120">
+</p>
 
-> A clean, minimalistic weather app.
+<h1 align="center">O Weather</h1>
+
+<p align="center">A clean, minimalistic weather app.</p>
 
 ## Table of Contents
 
 - [Description](#description)
+- [Screenshots](#screenshots)
 - [Key Features](#key-features)
 - [Technologies](#technologies)
 - [Project Structure](#project-structure)
@@ -20,6 +25,14 @@
 ## Description
 
 **O Weather** is a minimalistic Android weather app in the same black style as [olauncher](https://github.com/7julian8/olauncher). No account, no ads, no API key.
+
+## Screenshots
+
+<p align="center">
+  <img src="fastlane/metadata/android/main.png" alt="Weather screen" width="30%">
+  <img src="fastlane/metadata/android/cities.png" alt="Cities screen" width="30%">
+  <img src="fastlane/metadata/android/settings.png" alt="Settings screen" width="30%">
+</p>
 
 ## Key Features
 
@@ -108,7 +121,7 @@ Background updates use the last location found while the app was open.
 
 ## License
 
-This project does not specify a license yet. Please contact [7julian8](https://github.com/7julian8) about permissions.
+Licensed under Apache-2.0. See [LICENSE](LICENSE).
 
 ## Acknowledgments
 
