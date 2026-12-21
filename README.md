@@ -1,6 +1,6 @@
 # O Weather
 
-> Calm weather for where you are.
+> A clean, minimalistic weather app.
 
 ## Table of Contents
 
